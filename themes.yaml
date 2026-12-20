@@ -1,0 +1,16 @@
+layout: overlap
+timeline: switch
+
+themes:
+  - name: Esports and livestreaming
+    color: '#2b7a9b'
+    papers: [toxic2024, asiangames2025, darkside2024, interactions2023, loyalty2023, gamification2022, costream2022,
+             needs2022, pushpull2020, motivation2020, demand2020]
+  - name: Fans, events, and sport markets
+    color: '#a8741a'
+    papers: [betting2025, womens2023, sponsorship2022, shanghai2022, golf2020, nhl2020, growing2018, youth2017, soccer2015]
+    also: [costream2022, interactions2023, stadium2025]
+  - name: Athletes, social media, and AI
+    color: '#c93f63'
+    papers: [smiles2026, swift2026, break50-2026, athletes2026, stadium2025, olympics2025]
+    also: [asiangames2025]

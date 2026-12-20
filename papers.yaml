@@ -1,0 +1,689 @@
+# Papers shown on the research map. See README.md for the fields and how to add a paper.
+
+name: T. Y. Qian
+title: "Research Map"
+
+papers:
+
+  - key: athletes2026
+    title: "Crafting the athlete-influencer image: A multimodal analysis of student-athletes’ social media profiles"
+    handle: "Student-Athletes as Influencers"
+    authors: [W. Li, T. Y. Qian, C. Xu]
+    year: 2026
+    venue: "Proceedings of the 59th Hawaii International Conference on System Sciences"
+    url: https://doi.org/10.24251/hicss.2026.370
+    summary: >
+      College athletes with smaller and larger followings on Instagram present themselves through
+      different combinations of images and biography text.
+    abstract: >
+      This study examines how the National Collegiate Athletic Association (NCAA) student-athletes,
+      as an emerging group of social media influencers (SMIs), curate their Instagram biographies.
+      We identified multimodal textual and visual elements, with particular attention to variations
+      based on follower size (Macro vs. Micro). Our study found significant differences in profile
+      image quality, textual biography length, and thematic content. Specifically, micro-influencers
+      combined professionally oriented (Frontstage) textual elements with relatable personal-life
+      (Backstage) imagery, whereas macro-influencers utilized more abstract (Offstage) visuals
+      accompanied by detailed biographies. Additionally, subtle gender differences emerged; female
+      macro-influencers chose images with greater color diversity, while male micro-influencers
+      selected brighter profile images. Nonetheless, overall thematic profiles remained consistent
+      across genders. These findings extend self-presentation theory and the Model of Athlete Brand
+      Image (MABI), offering novel insights for student athletes’ personal branding strategies
+      within the influencer marketing context.
+
+  - key: smiles2026
+    title: "Understanding how athlete smiles influence sport consumer evaluations"
+    handle: "How Athlete Smiles Shape Consumer Evaluations"
+    authors: [S. Chen, T. Y. Qian, C. Collins, X. Wu, J. J. Zhang]
+    year: in press
+    venue: "Sport Marketing Quarterly"
+    url: https://doi.org/10.1177/10616934261514002
+    summary: >
+      Across NBA player-game data and two experiments, consumers respond less favorably to athletes
+      with open-mouth smiles, partly because those athletes appear less competitive.
+    abstract: >
+      Smiling is a common strategy athletes use for self-presentation and personal branding across
+      platforms (e.g., headshots, social media posts), but are all smiles equally effective?
+      Building on Goffman's theory of self-presentation and prior research in psychology and athlete
+      branding, this research examines how two fundamental smile features, mouth openness and
+      Duchenne-ness (eye-region activation), jointly influence sport consumer evaluations. One field
+      study analyzing 34,155 NBA player-game evaluations and two experiments show that consumers
+      respond less favorably to athletes displaying open-mouth (vs. closed-mouth) smiles, with
+      evidence consistent with perceived competitiveness as the underlying mechanism. However, this
+      negative effect of mouth openness is attenuated (i) when the smile is Duchenne, a
+      configuration that more reliably signals genuine enjoyment, and (ii) when competitiveness is
+      less relevant to the evaluative context (e.g., in a lifestyle-oriented brand endorsement).
+      These findings extend research on athlete branding and offer practical guidance for managing
+      athlete brand images across contexts.
+
+  - key: swift2026
+    title: "Romantic relationships, athlete branding, and social media dynamics: Examining the NFL’s Instagram posts and fan responses to Taylor Swift content"
+    handle: "The NFL, Taylor Swift, and Fan Responses on Instagram"
+    authors: [W. Li, T. Y. Qian, H. Gong, C. Xu]
+    year: 2026
+    venue: "Journal of Sport Management"
+    url: https://doi.org/10.1123/jsm.2025-0076
+    image: images/swift2026.jpg
+    summary: >
+      NFL Instagram posts that show Taylor Swift and Travis Kelce with few explicit romantic cues
+      earn more likes and more favorable comments.
+    abstract: >
+      Leagues increasingly feature athletes’ off-field romantic relationships on social media, yet
+      little is known about how they shape the audience response. Our study sheds light on how
+      textual–visual configurations depicting romantic relationships affected user engagement.
+      Forty-one National Football League Instagram posts about Taylor Swift and Travis Kelce’s
+      relationship and 201,472 user comments were examined. Findings revealed that posts visually
+      presenting Swift and Kelce with minimal romantic cues generated higher likes and more
+      favorable sentiment than explicitly romantic content. Furthermore, we identified brand image
+      tensions stemming from the National Football League’s simultaneous engagement of pop-culture
+      audiences and traditional football fans, leading to polarized reactions rooted in a gendered,
+      resource-allocation conflict. Our study illustrated how cognitive schema conflicts influenced
+      audience responses to cross-cultural social media marketing efforts while providing practical
+      guidance for integrating athlete romance into social media content through optimal
+      visual–textual combinations that effectively manage competing audience expectations.
+
+  - key: break50-2026
+    title: "Sports, politics, and social media: A human-AI collaborative analysis of consumer reactions to Trump’s Break 50 appearance"
+    handle: "Reactions to Trump’s Break 50 Appearance"
+    authors: [T. Y. Qian, H. Gong, C. Xu]
+    year: 2026
+    venue: "Journal of Retailing and Consumer Services"
+    url: https://doi.org/10.1016/j.jretconser.2025.104520
+    image: images/break50-2026.jpg
+    summary: >
+      Entertainment, political, and athletic frames lead social media users to judge the warmth and
+      competence of the same Break 50 appearance differently.
+    abstract: >
+      This study investigates consumer engagement on social media platforms in response to Donald
+      Trump's participation in Bryson DeChambeau's Break 50 golf series, focusing on audience
+      interpretation of politically infused sports entertainment. Drawing on framing theory and
+      stereotype content model (SCM), we systematically examined YouTube and Instagram comments
+      through an innovative human-AI collaboration pipeline integrating BERTopic, reasoning-enhanced
+      large language models (LLMs), LLM fine-tuning, and embedding-based semantic evaluations. Our
+      analysis identified three distinct generic frames, entertainment, politics/controversy, and
+      athletics, each eliciting unique warmth and competence evaluations. Entertainment frames
+      consistently occupied SCM's admiration quadrant, whereas political discourse more often
+      aligned with contempt. However, several issue-specific frames deviated from traditional SCM
+      profiles, revealing nuanced audience perceptions such as warm-but-incompetent and
+      cold-but-competent stereotypes. Cross-platform comparisons uncovered evaluative reversals,
+      indicating that perceptions of Trump shifted with platform norms and audience composition.
+      Theoretically, the findings extend framing theory by illustrating how audiences actively
+      co-construct meaning in politically salient entertainment contexts, while reaffirming SCM's
+      utility in analyzing spontaneous digital discourse. Methodologically, we demonstrate a
+      scalable, replicable human-AI workflow for large-scale, theory-driven social media analysis.
+      Practically, the results offer insights for content creators, sports marketers, and political
+      strategists seeking to navigate the reputational opportunities and risks of aligning with
+      polarizing figures in cross-platform media environments.
+
+  - key: asiangames2025
+    title: "Esports’ debut as a medal event at the 2023 Asian Games: Exploring public perceptions with BERTopic and GPT-4 topic fine-tuning"
+    handle: "Esports at the 2023 Asian Games"
+    authors: [T. Y. Qian, B. Yu, W. Li, C. Xu]
+    year: 2025
+    venue: "Proceedings of the 58th Hawaii International Conference on System Sciences"
+    url: https://doi.org/10.24251/hicss.2025.515
+    summary: >
+      Topic modeling with GPT-4 identifies five themes in how the public discussed the debut of
+      esports as a medal event at the Asian Games.
+    abstract: >
+      This study examined the public opinions of esports at the 2023 Asian Games and value
+      co-creation during the event using an LLM-enhanced BERTopic modeling analysis. We identified
+      five major themes representing public perceptions, as well as how major stakeholders
+      co-created value within and beyond the esports ecosystem. Key findings highlighted the
+      strategic use of social media marketing to influence public opinion and promote esports events
+      and brands, emphasizing the importance of event logistics and infrastructure. Additionally,
+      the study revealed the co-creation value contributed by stakeholders outside the traditional
+      esports ecosystem, particularly in promoting national representation and performance. Our
+      findings supported the ongoing efforts to legitimize esports as a sport, noting that
+      mainstream recognition remains a challenge. The inclusion of esports as a medal event
+      showcased broader acceptance and helped mitigate negative public perceptions. Moreover,
+      contributions from non-traditional stakeholders underscored the value of cross-subcultural
+      collaborations in esports.
+
+  - key: betting2025
+    title: "Between the lines: Legal consciousness and consumer perceptions of online sports betting"
+    handle: "Perceived Legality of Online Sports Betting"
+    authors: [B. Mastromartino, W. Li, T. Y. Qian]
+    year: 2025
+    venue: "Journal of Gambling Studies"
+    url: https://doi.org/10.1007/s10899-025-10394-y
+    summary: >
+      People who believe online sports betting is legal report more consumer protection, more
+      control over their behavior, and stronger intentions to bet.
+    abstract: >
+      This study investigates how perceived legality of online sports betting influences perceptions
+      of consumer protection, behavioral control, and future betting intentions. Employing general
+      linear modeling (GLM) and fuzzy-set Qualitative Comparative Analyses (fsQCA), we assess these
+      relationships across different types of online betting activities and among varying levels of
+      betting experience. Results revealed that participants who perceived online sports betting as
+      legal reported higher levels of perceived consumer protection, perceived behavioral control,
+      and future betting intentions. The fsQCA identified specific configurations leading to high
+      future betting intentions. Notably, two configurations emerged: (1) bettors who perceive
+      betting as legal, participate in Daily Fantasy Sports (DFS), and have high perceived
+      behavioral control; and (2) bettors involved in prop pick’em wagering with high perceived
+      consumer protection and high perceived behavioral control. This study highlights the
+      importance of perceived legality, consumer protection, and behavioral control in shaping
+      consumer perceptions and intentions with online sports betting. The identification of specific
+      factor combinations suggests that regulatory and policy efforts should consider the
+      multifaceted nature of consumer behavior in online sports betting. Tailored strategies that
+      enhance legal consciousness, strengthen consumer protection measures, and empower bettors can
+      more effectively promote responsible gaming practices.
+
+  - key: stadium2025
+    title: "Experience is all you need: A large language model application of fine-tuned GPT-3.5 and RoBERTa for aspect-based sentiment analysis of college football stadium reviews"
+    handle: "College Football Game Day Experience"
+    authors: [T. Y. Qian, W. Li, H. Gong, C. S. Seifried, C. Xu]
+    year: 2025
+    venue: "Sport Management Review"
+    url: https://doi.org/10.1080/14413523.2024.2386467
+    image: images/stadium2025.jpg
+    summary: >
+      Fine-tuned language models read Tripadvisor reviews of college football stadiums and show that
+      fixing functional and safety problems does the most to raise ratings.
+    abstract: >
+      Despite extensive research in service industries, fine-grained explorations of customer
+      experience within spectator sports remain limited. This study pioneers a transfer learning
+      approach grounded in a post-positivism paradigm, underpinned by an integrative customer
+      experience framework for aspect-based sentiment analysis of user-generated content, shedding
+      light on the complexity of the college football game day experience. Three fine-tuned large
+      language models were employed to qualitatively identify and quantitatively analyze customer
+      experience from Tripadvisor reviews on college football stadiums. Our findings indicated that
+      fans’ positive reactions to stimuli related to core (game dynamics), functional
+      (facilities/services), emotional (intense feelings), and socialization (fan
+      interactions/bonding) significantly increased the likelihood of them giving a five-star
+      rating. Mitigating negative experiences across functional, emotional, socialization, safety,
+      and monetary experience was crucial for achieving a top rating, with reducing negative
+      functional issues and safety concerns having the greatest positive impact. Our study
+      contributes to the sport management literature by establishing a unified view of customer
+      experience, enabling a holistic conceptualization and operationalization of customer
+      experience in spectator sports. Empirically, our research proposes targeted strategies to
+      manage customer experience in college football and offers sport management professionals
+      ready-to-use large language models along with detailed deployment guidelines tailored for
+      distinct use cases.
+
+  - key: olympics2025
+    title: "Tweets, triumphs, and tensions: A machine learning approach to decoding multi-tier thematic framing of the 2022 Beijing Winter Olympics on social media"
+    handle: "Framing the 2022 Beijing Winter Olympics"
+    authors: [C. Xu, T. Y. Qian, L. Yang, D. Liu]
+    year: 2025
+    venue: "Communication & Sport"
+    url: https://doi.org/10.1177/21674795241262667
+    image: images/olympics2025.jpg
+    summary: >
+      Posts on X framed the 2022 Beijing Winter Olympics through athletic achievement, international
+      participation, and geopolitics, and engagement differed by the size of the creator.
+    abstract: >
+      The current study explored the thematic framing of the 2022 Beijing Winter Olympics on X
+      (Twitter), examining how these thematic frames and audience engagement varied across various
+      content creator tiers—mega, macro, micro, and nano content creators—throughout the year
+      surrounding the event. Through the lens of the framing theory, we employed LDA topic modeling
+      and identified three dominant thematic frames: athletic achievements and competition results,
+      international participation dynamics including boycotts and diplomatic engagements, and
+      geopolitical undertones reflecting on the host nation and global conflicts. A noticeable
+      relationship between thematic frames and engagement levels was observed consistently across
+      creator tiers, with athleticism and contest outcomes garnering sustained attention,
+      underscoring its pivotal role in event discussions. Moreover, our findings revealed unique
+      engagement patterns across creator tiers. Mega creators amplified reactions to sports
+      achievements. Macro creators displayed varied engagement, suggesting responsiveness to ongoing
+      events. Micro creators saw fluctuating engagement with a focus on geopolitical issues. Nano
+      creators actively engaged with both sports achievements and political discussions. Overall,
+      the study illuminates the complexities of media representations and audience perceptions,
+      while dissecting the impactful role played by different tiers of content creators in driving
+      public engagement with a global sporting spectacle.
+
+  - key: toxic2024
+    title: "A hybrid SEM-fsQCA approach to examine spectators’ toxic behavior in professional team esports"
+    handle: "Toxic Behavior in Professional Team Esports"
+    authors: [T. Y. Qian, B. Yu, C. S. Seifried, J. M. Martinez, R. Matz, L. Luo]
+    year: 2024
+    venue: "Proceedings of the 57th Hawaii International Conference on System Sciences"
+    url: https://doi.org/10.24251/hicss.2024.536
+    summary: >
+      Personality traits, game identification, and gender predict toxic behavior among League of
+      Legends viewers, and no single trait explains it alone.
+    abstract: >
+      The rising popularity of professional team esports has brought along an unwelcome increase in
+      toxic behavior (TB) during live esports streams. To better understand the dynamics of TB, we
+      collected a survey sample of League of Legends (LoL) Esports audience (n = 430) members and
+      delved into the influence of Big Five and Dark Triad personality traits, game identification,
+      team identification, as well as demographics on TB. Employing the fuzzy set qualitative
+      comparative analysis (fsQCA) and partial least squares structural equation modeling (PLS-SEM),
+      we found that conscientiousness, openness to experience, neuroticism, psychopathy, game
+      identification, and gender were significant predictors of TB. The fsQCA results highlighted
+      that both high or low levels of TB would arise from a composite mix of variables rather than a
+      single determinant. This study emphasizes the intricate interconnections between various TB
+      influencers and provides new insights into the complexity of TB.
+
+  - key: darkside2024
+    title: "Exploring the dark side of esports online spectatorship: Passion as a mediator and collective narcissism as a moderator"
+    handle: "The Dark Side of Esports Spectatorship"
+    authors: [T. Y. Qian, K. Sonkeng, L. Luo]
+    year: 2024
+    venue: "Communication & Sport"
+    url: https://doi.org/10.1177/21674795231164305
+    summary: >
+      Obsessive and harmonious passion connect team identification to online toxicity among fans of
+      professional esports teams in China.
+    abstract: >
+      The rise of esports as an emerging spectator phenomenon has led to a growing number of esports
+      fans who participate in online discussions and communities. With a larger and more diverse fan
+      base, the increased engagement has also caused a surge in online toxicity. In this study, we
+      seek to understand how online toxicity is stimulated through team identification, passion, and
+      collective narcissism in esports online spectatorship. Survey data ( n = 467) was collected
+      from fans of professional esports teams competing in Riot Games’ League of Legends Pro League
+      in China and analyzed using Partial least squares structural equation modelling. Mediation and
+      moderation analyses were conducted to verify the proposed hypotheses. We provided an improved
+      understanding of the enactment of online toxicity and showed how team identification would
+      manifest in both obsessive passion and harmonious passion. The identified bifurcated mediation
+      effects of obsessive passion and harmonious passion as well as the moderating role of
+      collective narcissism in the team identification-obsessive passion relationship extended the
+      literature on team identification and dysfunctional fandom in esports. Our study offered new
+      insights into the negativities associated with esports online spectatorship and proposed a
+      passion-oriented strategy to mitigate online toxicity among esports fans.
+
+  - key: interactions2023
+    title: "Virtual interactions and sports viewing on social live streaming platforms: The role of co-creation experiences, platform involvement, and follow status"
+    handle: "Virtual Interactions and Sports Viewing on Twitch"
+    authors: [T. Y. Qian, C. S. Seifried]
+    year: 2023
+    venue: "Journal of Business Research"
+    url: https://doi.org/10.1016/j.jbusres.2023.113884
+    summary: >
+      Virtual interactions on Twitch strengthen co-creation experiences and platform involvement,
+      which lead viewers to keep watching Thursday Night Football.
+    abstract: >
+      This study deciphers the underlying mechanism by which virtual interactions influence sports
+      viewing on a social live streaming (SLS) platform. Survey data was collected from 741 viewers
+      who watched Thursday Night Football (TNF) co-streaming on Twitch and was subsequently analyzed
+      via Partial least squares structural equation modeling (PLS-SEM). We identified distinct
+      effects of virtual interactions on co-creation experiences and platform involvement, which
+      served as serial mediators, and in turn, engendered intentions to watch TNF co-streaming.
+      Viewers’ follow status was found to moderate the impacts of co-creation experiences and
+      platform involvement on watching intentions. Our study explores the interconnections between
+      service dominant (S-D) logic and social identity theory (SIT), expounding how virtual
+      interactions may impact sports viewing in the SLS service ecosystem. The findings shed light
+      on the means of fostering an interactive environment conducive to co-creating meaningful
+      experiences and developing lasting relationships in synchronous social media.
+
+  - key: loyalty2023
+    title: "Gamification for consumer loyalty: An exploration of unobserved heterogeneity in gamified esports social live streaming"
+    handle: "Gamification for Consumer Loyalty"
+    authors: [T. Y. Qian, B. Yu, R. Matz, L. Luo, C. Xu]
+    year: 2023
+    venue: "Telematics and Informatics"
+    url: https://doi.org/10.1016/j.tele.2023.102062
+    summary: >
+      Gamification does not affect all esports viewers alike: distinct segments respond differently
+      in their loyalty to a streaming platform.
+    abstract: >
+      Esports has been boosted by the proliferation of gamified social live streaming (SLS)
+      platforms over the past few years. While previous research has recognized the complexity of
+      gamification, limited scholarship has examined gamification effectiveness in terms of consumer
+      loyalty in esports. Through the lens of technology acceptance model (TAM), the current study
+      surveyed esports consumers of two SLS platforms (n = 583) to explore the relationships between
+      gamification dimensions, TAM determinants, and SLS platform loyalty. We examined the
+      structural model on both aggregate and segment-specific levels and revealed the existence of
+      unobserved heterogeneity in the model’s paths and observations. The findings provided unique
+      insights into gamification effectiveness and esports consumer heterogeneity. Theoretical and
+      managerial implications were discussed accordingly.
+
+  - key: womens2023
+    title: "Toward a better understanding of core and peripheral market demand for women’s spectator sports: An importance-performance map analysis approach based on gender"
+    handle: "Market Demand for Women’s Spectator Sports"
+    authors: [T. Y. Qian, R. Matz, L. Luo, C. Zvosec]
+    year: 2023
+    venue: "Sport Management Review"
+    url: https://doi.org/10.1080/14413523.2022.2038922
+    summary: >
+      At the Wuhan Open, player quality and economic consideration matter most to attendance
+      intentions, while schedule, venue, and services matter differently to women and men.
+    abstract: >
+      Although the concept of market demand has been extensively examined in the literature, most
+      scholarly efforts have been devoted to understanding men’s spectator sports. There is scant
+      research that investigates market demand for women’s spectator sports with a focus on gender
+      dynamics. This study sought to fill that gap through developing a formative–formative
+      hierarchical component model of core and peripheral market demand for a women’s professional
+      tennis event (the Wuhan Open) and examining their differing impacts on future attendance
+      intentions based on gender. Results derived from the importance-performance map analysis
+      (IPMA) indicated that the most important core market demand components were player quality and
+      economic consideration. However, only women considered game schedule important, while only men
+      deemed venue characteristics and peripheral services important. Our study highlights the
+      necessity and merits of deciphering market demand for women’s spectator sports in a more
+      nuanced manner and contributes to the growing marketing literature on women’s sports fandom.
+      Managerially, we offer practical implications per the IPMA for more effective and efficient
+      integration of marketing initiatives.
+
+  - key: sponsorship2022
+    title: "Reversing equity transfer in sponsorship for competitive advantage of emerging local events: Quantitative evidence from an experimental study"
+    handle: "Reversing Equity Transfer in Sponsorship"
+    authors: [J. J. Wang, T. Y. Qian, B. Li, B. Mastromartino]
+    year: 2022
+    venue: "International Journal of Sports Marketing and Sponsorship"
+    url: https://doi.org/10.1108/IJSMS-08-2021-0172
+    summary: >
+      Experiments show that a sponsor’s brand equity raises the perceived value of an emerging local
+      event and the intention to take part in it.
+    abstract: >
+      Built upon the balance theory and schema theory, this study examined the impact of sponsors'
+      intangible attributes, including consumer-based brand equity (CBBE) and brand-event image fit
+      (BEIF), on consumer responses to emerging local events (ELEs), as well as major boundary
+      conditions of this mechanism. Theoretical hypotheses were tested using multivariate analysis
+      of covariance and structural equation modeling with the data from two experiments: the
+      experiment in the pilot study was used to calibrate sponsor stimuli, and the experiment in the
+      main study was designed to assess consumer responses to different sponsor-event combinations.
+      Results of this experimental study illustrated the dominant role of CBBE in influencing
+      individuals' perceived event value and intention to participate in the context of ELEs and
+      revealed the noticeable but limited moderating effects of BEIF and sport identification. This
+      study highlighted the importance of sponsorship in the marketing communications of ELEs and
+      suggested prioritizing the overall attributes of sponsors in the sponsor-selection. This study
+      also called for more research attention directed toward the intangible benefits that sporting
+      events could receive from sponsorship deals.
+
+  - key: shanghai2022
+    title: "Impact of market demand on recurring hallmark sporting event spectators: An empirical study of the Shanghai Masters"
+    handle: "Market Demand at the Shanghai Masters"
+    authors: [L. Luo, T. Y. Qian, G. Rich, J. J. Zhang]
+    year: 2022
+    venue: "International Journal of Sports Marketing and Sponsorship"
+    url: https://doi.org/10.1108/IJSMS-12-2020-0218
+    summary: >
+      Core and peripheral features of the Shanghai Masters build spectators’ identification with the
+      event, and peripheral features matter more to first-time spectators.
+    abstract: >
+      The current study was designed to (1) identify core and peripheral market demand for a
+      recurring hallmark sporting event, testing their impact on event identification and behavioral
+      intentions; and to (2) explore the effect of core and peripheral market demand on event
+      identification between first-time and repeat spectators. Research participants ( N = 540) were
+      spectators at the Shanghai Masters over a span of seven days. Data were analyzed using partial
+      least squares structural equation modeling (PLS-SEM) and partial least squares multi-group
+      analysis (PLS-MGA). Significant, positive relationships were found between core market demand
+      and event identification, and between core market demand and behavioral intentions. In
+      contrast, peripheral market demand only had significant, positive effect on event
+      identification; however, findings revealed that event identification fully mediated the
+      relationships between peripheral market demand and behavioral intentions. Additionally, the
+      effect of peripheral market demand on event identification was greater among first-time
+      spectators than repeat spectators. This study contributed to the application of PLS-SEM in
+      sport management research by adopting a formative-formative hierarchical component model (HCM)
+      to address the prevailing measurement model misspecification of market demand constructs. The
+      findings highlighted the merits of promoting market demand associated with recurring hallmark
+      sporting events and the importance of enhancing event identification through differential
+      market penetration schemes across different spectator groups.
+
+  - key: gamification2022
+    title: "Gamification for value creation and viewer engagement in gamified livestreaming services: The moderating role of gender in esports"
+    handle: "Gamification and Viewer Engagement"
+    authors: [T. Y. Qian, R. Matz, L. Luo, C. Xu]
+    year: 2022
+    venue: "Journal of Business Research"
+    url: https://doi.org/10.1016/j.jbusres.2022.02.082
+    image: images/gamification2022.jpg
+    summary: >
+      Immersive and social gamification raise perceived value and engagement in esports livestreams,
+      with different effects for women and men.
+    abstract: >
+      The current study examined the relationships between gamification, perceived value, and viewer
+      engagement in a gamified livestreaming service, where gamification complemented the viewing of
+      an esports event. Data from 458 viewers on a livestreaming platform were analyzed using
+      partial least squares structural equation modeling. The results showed that immersion and
+      socialization gamification enhanced the event’s perceived value and viewer engagement, while
+      the effects of achievement gamification were weak and not significant. Moreover, we identified
+      gendered differences as to engagement enhancement in esports livestreams. Immersion
+      gamification and functional value of the event were more influential among females, whereas
+      socialization gamification and social value were more impactful among males. Theoretical and
+      practical implications that can help researchers and practitioners better understand, design,
+      and operate gamification are discussed.
+
+  - key: costream2022
+    title: "Watching sports on Twitch? A study of factors influencing continuance intentions to watch Thursday Night Football co-streaming"
+    handle: "Thursday Night Football Co-Streaming on Twitch"
+    authors: [T. Y. Qian]
+    year: 2022
+    venue: "Sport Management Review"
+    url: https://doi.org/10.1080/14413523.2021.1930700
+    image: images/costream2022.jpg
+    summary: >
+      The fit between a streamer and the game, together with virtual interactions, keeps viewers
+      returning to Thursday Night Football co-streams on Twitch.
+    abstract: >
+      An emerging form of social media service – livestreaming – has been increasingly adopted by
+      sports organizations to foster fan engagement. The National Football League (NFL) is no
+      exception to this trend as it collaborates with Twitch, one of the most popular livestreaming
+      platforms, to broadcast Thursday Night Football (TNF). By leveraging Twitch’s video game
+      personalities (streamers), the new format of sports livestreaming, also known as co-streaming,
+      allows the co-creation of TNF experience characterized by personalized commentary and ample
+      socialization opportunities. Given the novel partnership, the current study drew from
+      service-dominant logic (S-D logic) to examine the relationships among co-streamer expertise,
+      co-streamer identification, co-streaming fit, virtual interactions, and continuous watching
+      intentions. Results obtained from an empirical study on 2019 TNF co-streaming showed that both
+      co-streaming fit and virtual interactions positively impacted continuous watching intentions.
+      More importantly, co-streaming fit mediated the effects of co-streamer expertise and viewer
+      identification on behavioral proclivities. Among highly identified viewers, co-streamer
+      expertise had a greater impact on co-streaming fit. Findings gleaned from this study broadened
+      the applicability of S-D logic and advanced the understanding of value co-creation in sports
+      livestreaming.
+
+  - key: needs2022
+    title: "Fulfilling the basic psychological needs of esports fans: A self-determination theory approach"
+    handle: "Basic Psychological Needs of Esports Fans"
+    authors: [T. Y. Qian, J. J. Wang, J. J. Zhang, J. Hulland]
+    year: 2022
+    venue: "Communication & Sport"
+    url: https://doi.org/10.1177/2167479520943875
+    summary: >
+      Relatedness is the most salient of the three basic psychological needs that esports
+      consumption satisfies.
+    abstract: >
+      This study examines esports fans’ psychological processes and pertinent behaviors through the
+      lens of the self-determination theory (SDT). The extent to which the esports fans’ basic
+      psychological needs—that is, competence, autonomy, and relatedness—are satisfied were assessed
+      by using a composite latent variable model. Findings derived from the data analyses confirmed
+      the relevance of the SDT in explaining pertinent information on need satisfaction, motivation,
+      and related consumption behaviors. In particular, relatedness was identified as the most
+      salient basic psychological need dimension, suggesting that satisfying this need is critically
+      important for esports consumption. Both the inquiry protocol and the findings of this
+      investigation contribute to the existing literature on motivation by developing an SDT model
+      in esports media studies. Further discussions were made on deciphering the opportunities and
+      challenges associated with the burgeoning esports industry.
+
+  - key: golf2020
+    title: "Sport spectatorship and health benefits: A case of a Japanese professional golf tournament"
+    handle: "Golf Spectatorship and Health"
+    authors: [Y. Watanabe, T. Y. Qian, J. J. Wang, N. D. Pifer, J. J. Zhang]
+    year: 2020
+    venue: "Frontiers in Psychology"
+    url: https://doi.org/10.3389/fpsyg.2020.01494
+    summary: >
+      Spectator services at a Japanese professional golf tournament influence physical activity,
+      which in turn relates to self-rated health and life satisfaction.
+    abstract: >
+      It has been well-argued that professional sport or mega sport events could serve as a catalyst
+      for sport participation behaviors through direct and indirect trickle-down effects. However,
+      there is limited research exploring the impact of spectator services during sport events on
+      personal and collective well-being. Elaborating on the social-ecological model and the concept
+      of market demand, this study attempted to fill the gap in the literature by measuring core
+      product (player attraction, event attractiveness, and course characteristics) and peripheral
+      spectator services (event services, event information, event amenity, and parking and
+      transportation) of a professional golf tournament hosted in Japan and examining how these
+      services factors would influence spectators' length of stay at a golf event, physical activity
+      as measured by step counts, self-rated health, and life satisfaction. Following the
+      administration of a questionnaire to spectators at a Japanese professional golf tournament (n
+      = 306) and conducting confirmatory factor analyses (CFA) and structural equation modeling
+      (SEM) analyses, research findings revealed that the tournament-related spectator services
+      would have an influence on physical activity, which could in turn influence self-rated health
+      and subsequently impact life satisfaction. That is, emphasizing the sense of accomplishment
+      fulfilled in sport spectatorship is recommended for the well-being of the spectators. The
+      findings of this study shed light on the significance of promoting golf spectatorship as an
+      effective means to facilitate a healthy lifestyle and in the meantime provide golf event
+      marketers with a unique, positive benefit through which their events can be promoted.
+
+  - key: nhl2020
+    title: "Developing a fanbase in niche sport markets: An examination of NHL fandom and social sustainability in the Sunbelt"
+    handle: "Building NHL Fandom in the Sunbelt"
+    authors: [B. Mastromartino, T. Y. Qian, J. J. Wang, J. J. Zhang]
+    year: 2020
+    venue: "Sustainability"
+    url: https://doi.org/10.3390/su12031115
+    summary: >
+      Family and media exposure did not play a role in how Sunbelt fans were socialized into hockey,
+      a departure from traditional beliefs about fandom.
+    abstract: >
+      In the modern day sport marketplace, professional sport teams face tough competition to build
+      and sustain a viable fan base. This study sought to address three research questions: (a) what
+      are the factors that contribute to the socialization of sports fans in niche sport markets?
+      (b) How do team-led and fan-led initiatives work to socialize fans? Finally, (c) to what
+      extent do the socialization factors affect identify as a sports fan for a niche sport and
+      overall fan consumption behavior? A questionnaire was administered to 535 NHL fans and data
+      were analyzed through conducting an Exploratory Factor Analysis, Exploratory Factor Analysis
+      and Structural Equation Modeling. The most notable findings revealed that influences from
+      family or media exposure did not play a factor in the socialization of these fans, signaling
+      the uniqueness of Sunbelt regional marketplace and a departure from traditional beliefs.
+      Discussions are focused on interpreting theoretical and practical implications for socializing
+      individuals into being hockey fans, growing professional hockey, projecting sustainable
+      development, and providing a framework for other sport leagues.
+
+  - key: pushpull2020
+    title: "Push and pull factors in e-sports livestreaming: A partial least squares structural equation modeling approach"
+    handle: "Push and Pull Factors in Esports Livestreaming"
+    authors: [T. Y. Qian, J. J. Wang, J. J. Zhang]
+    year: 2020
+    venue: "International Journal of Sport Communication"
+    url: https://doi.org/10.1123/ijsc.2020-0001
+    summary: >
+      Push and pull factors affect esports viewing in different ways and are equally important to
+      livestreaming.
+    abstract: >
+      Shifting from a player-oriented approach, e-sports has increasingly positioned itself as
+      emerging spectator entertainment. In the wake of the growing online viewer market, the
+      industry has made tremendous efforts to innovate marketing strategies and build up a base of
+      passionate fans across the globe. To augment this endeavor, the current study investigated
+      push and pull factors that influence e-sports online viewers’ consumption behaviors ( N =
+      1,309) using partial least squares structural equation modeling. The authors proposed a new
+      way to operationalize push and pull factors that have been relatively overlooked in the
+      literature. The findings indicated that, while push and pull factors had different effects on
+      e-sports consumption behaviors, they should be considered equally important in e-sports
+      livestreaming. The study expanded our understanding of the attractiveness and desirability of
+      e-sports and shed some critical light on management and marketing issues within and beyond the
+      e-sports space.
+
+  - key: motivation2020
+    title: "It is in the game: Dimensions of esports online spectator motivation and development of a scale"
+    handle: "Motivation Scale for Esports Spectatorship"
+    authors: [T. Y. Qian, J. J. Wang, J. J. Zhang, L. Z. Lu]
+    year: 2020
+    venue: "European Sport Management Quarterly"
+    url: https://doi.org/10.1080/16184742.2019.1630464
+    image: images/motivation2020.jpg
+    summary: >
+      Develops and validates a scale of why people watch esports online, with skill improvement and
+      vicarious sensation as motives unique to esports.
+    abstract: >
+      To tackle the idiosyncrasies associated with esports online spectatorship, the study was
+      designed to: (a) develop the Motivation Scale of Esports Spectatorship (MSES) and (b) identify
+      what motivates people to watch esports in an online environment. In phase 1 of the study,
+      qualitative data were collected from 8 semi-structured interviews and online open-ended
+      surveys (n = 207). Phase 2 implemented a series of quantitative components to test the motives
+      identified in phase 1 and develop the MSES on two samples of esports online spectators.
+      Exploratory factor analysis (n = 671), confirmatory factor analysis (n = 638), and structural
+      equation modeling analysis (n = 638) were performed to validate the MSES.Skill improvement and
+      vicarious sensation were the unique motives that emerged in the esports context. Distinct
+      perspectives were found regarding skill appreciation and socialization opportunity. Friends
+      bonding, competition excitement, competitive nature, entertaining nature, dramatic nature, and
+      game knowledge were found to mirror the motives of traditional sport consumers. The study made
+      an initial attempt to provide insights for scholars and practitioners to understand the
+      fast-growing esports consumer market. This study contributes to a growing body of sport
+      spectatorship literature by being one of the pioneering esports studies to investigate how the
+      integration of interactive and immersive experiences (e.g. first-person view, chat room, and
+      personality streams) impact esports spectators’ motivation and behaviors.
+
+  - key: demand2020
+    title: "Beyond the game: Dimensions of esports online spectator demand"
+    handle: "Dimensions of Esports Spectator Demand"
+    authors: [T. Y. Qian, J. J. Zhang, J. J. Wang, J. Hulland]
+    year: 2020
+    venue: "Communication & Sport"
+    url: https://doi.org/10.1177/2167479519839436
+    summary: >
+      Develops a scale of esports spectator demand in which chat rooms, streamer traits, stream
+      quality, and virtual rewards are unique to esports.
+    abstract: >
+      This study explored and evaluated the dimensions and consequences of esports online spectator
+      demand. In doing so, we identified preliminary dimensions of esports online spectator demand
+      based on semistructured interviews and online open-ended surveys. Findings resulted from the
+      qualitative study were adopted as the foundation to develop the Scale for Esports Spectator
+      Demand (SESD). To validate the SESD and assess the impact of the SESD factors on consumers’
+      cognitive and behavioral outcomes, a sample of esports online spectators ( N = 1,309)
+      responded to a survey containing the SESD, which was randomly split into two halves, with one
+      half for an exploratory factor analysis and the other half for a confirmatory factor analysis
+      and structural equation modeling analyses. A total of 32 items under eight SESD factors were
+      confirmed. While demand factors including commentary features, player characteristics, event
+      attractiveness, and schedule convenience have been found in traditional sport contexts, chat
+      room, streamer traits, stream quality, and virtual rewards appeared to be unique in esports.
+      All eight SESD factors, excluding schedule convenience, were significantly predictive of one
+      or more of the outcomes associated with esports consumption.
+
+  - key: growing2018
+    title: "The sport industry in growing economies: Critical issues and challenges"
+    handle: "The Sport Industry in Growing Economies"
+    authors: [J. J. Zhang, E. S. Kim, B. Mastromartino, T. Y. Qian, J. Nauright]
+    year: 2018
+    venue: "International Journal of Sports Marketing and Sponsorship"
+    url: https://doi.org/10.1108/IJSMS-03-2018-0023
+    summary: >
+      Introduces a special issue on the challenges that the sport industry faces in growing
+      economies.
+    abstract: >
+      The purpose of this paper is to encourage scholarly inquiries to critically examine broad
+      perspectives of marketing and business operations in the sport industry of growing economies.
+      A comprehensive review of literature was the primary research method to introduce the
+      following critical questions, “what are the major challenges in the sport industry of
+      developing economies in a globalized market environment and what to do?”. Seven articles are
+      selected based on their theoretical and practical contributions. This special issue is
+      committed to trigger more investigations into sport businesses in developing countries and
+      ultimately advancing theories and seeking solutions.
+
+  - key: youth2017
+    title: "When the future of Chinese soccer is at stake: Chinese youth’s attention, involvement and satisfaction"
+    handle: "Chinese Youth and Professional Soccer"
+    authors: [T. Y. Qian, J. J. Wang, W. W. Chou, E. S. Kim, J. J. Zhang, P. B. Gong]
+    year: 2017
+    venue: "International Journal of Sports Marketing and Sponsorship"
+    url: https://doi.org/10.1108/IJSMS-09-2016-0065
+    summary: >
+      A survey of 948 university students finds little attention to or involvement with Chinese
+      soccer and its professional league.
+    abstract: >
+      The purpose of this paper is to examine the impact of Chinese youth’s attention to and
+      involvement with Chinese soccer and its professional league, the Chinese Super League (CSL),
+      on their level of satisfaction. A survey study was employed to test the hypotheses. Research
+      participants ( n =948) were students from five major universities that represented each of the
+      five main geographic regions of China. Data were randomly assigned into two halves: one half
+      for CFA ( n =474) and the other half for structural equation modeling (SEM) ( n =474). Mplus
+      7.0 was used to conduct both the CFA and SEM. The findings of this study indicated an overall
+      lack of attention to and involvement with Chinese soccer and CSL among Chinese youths.
+      Discussions have been presented on the causes of the lack of youth passion for Chinese soccer
+      and suggestions have been articulated to improve the effectiveness and efficiency of policy
+      formulation, business operation and marketing strategy. The present study built on the extant
+      sport management literature, demonstrated the complexity of consumers’ cognition and conation
+      in the professional soccer setting, and revealed counter-intuitive relationship between
+      attitudinal traits and behavioral patterns, which in turn provided unique insights for Chinese
+      professional soccer marketers, managers and administrators.
+
+  - key: soccer2015
+    title: "Fans’ attention to, involvement in, and satisfaction with professional soccer in China"
+    handle: "Fan Satisfaction with Professional Soccer in China"
+    authors: [P. B. Gong, N. D. Pifer, J. J. Wang, M. Kim, M. K. Kim, T. Y. Qian, J. J. Zhang]
+    year: 2015
+    venue: "Social Behavior and Personality"
+    url: https://doi.org/10.2224/sbp.2015.43.10.1667
+    summary: >
+      Among 926 Chinese Super League spectators, those who paid more attention to the league and
+      were more involved with it were less satisfied with how it was run.
+    abstract: >
+      We investigated the level of Chinese soccer fans' satisfaction with the development of
+      professional soccer in China on the basis of their attention to, and involvement with, the
+      Chinese Football Association Super League (CSL) and its teams. Research participants ( N =
+      926) were spectators at CSL games who responded to a questionnaire. Results revealed that the
+      attention consumers paid to, and their involvement with, the CSL were negatively related to
+      their satisfaction with the league's operation and marketing. These findings contradict
+      existing theories and beliefs that positive consumer cognition leads to positive consumer
+      affect, indicating the presence of serious issues associated with the CSL administration. The
+      failings of the CSL are discussed.
